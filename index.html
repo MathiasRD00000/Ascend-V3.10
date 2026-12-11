@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111820">
+  <meta name="ascend-api-base" content="">
+  <meta name="description" content="ASCEND — a practical, visual space for routines, care, style and everyday progress.">
+  <title>ASCEND 3.10 — Your personal space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="v3.css">
+  <link rel="stylesheet" href="v34.css">
+  <link rel="stylesheet" href="v36.css">
+  <link rel="stylesheet" href="v37.css">
+  <link rel="stylesheet" href="v38.css">
+  <link rel="stylesheet" href="v39.css">
+  <link rel="stylesheet" href="v310.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <button class="brand" data-page="home" aria-label="ASCEND home">
+        <span class="brand-mark">A<span></span></span>
+        <span class="brand-name">ASCEND<small>PERSONAL SPACE · 3.10</small></span>
+      </button>
+      <div class="nav-scroll" id="sideNav"></div>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span>“</span><p>Small steps.<br>Clearer days.</p><small>KEEP YOUR OWN PACE</small></div>
+        <button class="profile-chip" data-page="settings"><span class="avatar" id="sidebarAvatar">A</span><span class="profile-copy"><b id="sidebarName">Your space</b><small>Personal settings</small></span><span class="profile-arrow">↗</span></button>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="breadcrumb"><span>YOUR WORKSPACE</span><i>/</i><b id="currentSection">OVERVIEW</b></div>
+        <div class="top-actions"><span class="date-pill"><span class="live-dot"></span><span id="todayLabel">TODAY</span></span><button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">◐</button><button class="top-avatar" data-page="settings" id="topAvatar" aria-label="Open settings">A</button></div>
+      </header>
+      <main id="appMain" tabindex="-1"></main>
+      <footer class="app-footer"><span>ASCEND <b>3.10</b></span><span>BUILT AROUND YOUR EVERYDAY</span><span>LOCAL DATA · YOUR DEVICE</span></footer>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"></nav>
+  </div>
+  <div class="modal-backdrop hidden" id="modalBackdrop"></div>
+  <section id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section>
+  <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+  <input id="importFile" type="file" accept="application/json,.json" hidden>
+  <script src="app.js"></script>
+  <script src="guide-catalog.js"></script>
+  <script src="v3.js"></script>
+  <script src="v34.js"></script>
+  <script src="v36.js"></script>
+  <script src="v37.js"></script>
+  <script src="v38.js"></script>
+  <script src="v39.js"></script>
+  <script src="v310.js"></script>
+</body>
+</html>
